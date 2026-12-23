@@ -69,6 +69,7 @@ python scripts/check_env.py
 2. 提交前运行 `scripts/check_env.py` 与 `pytest`。
 3. `.venv/` 不入库；每人用同一套锁定文件在本地重建环境即可得到一致依赖。
 4. 升级 Python 或依赖需全组同步：改 `.python-version` / `requirements*.txt` / 本 README 后统一重装。
+5. `requirements*.txt` 的注释保持英文 ASCII：Windows 上 Python 3.12 新建 venv 自带的旧版 pip 会按 GBK 读取文件，中文注释会导致解码失败。
 
 ## 目录结构
 
