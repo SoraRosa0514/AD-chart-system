@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# 本地环境变量
+.env
+
+# 本地数据 / SQLite 数据库（不入库）
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# 本地下载的 SQLite 命令行工具（二进制，不入库）
+tools/sqlite/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 重复的压缩包（目录已入库，压缩包不入库）
+/AD量表统一结果数据库-v1.0.0.zip

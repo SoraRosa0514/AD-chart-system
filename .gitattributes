@@ -1,0 +1,8 @@
+# 默认由 Git 处理文本换行
+* text=auto
+
+# Windows PowerShell 脚本统一 CRLF（已保存 UTF-8 BOM，兼容 PS 5.1）
+*.ps1 text eol=crlf
+
+# 统一结果数据库包保持字节原样，确保 clone 后 SHA256SUMS 校验仍有效
+AD量表统一结果数据库-v1.0.0/** -text

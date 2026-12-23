@@ -1,0 +1,9 @@
+[project]
+name = "ad-chart-system"
+version = "0.1.0"
+description = "老年痴呆量表输入系统（软件工程课程项目）"
+requires-python = ">=3.12,<3.13"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
