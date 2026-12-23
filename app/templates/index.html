@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h2>项目已启动</h2>
+  <p>这是环境验证用的最小页面。后续将在这里实现患者管理与量表录入。</p>
+  <ul class="env-list">
+    <li>Python：{{ python_version }}</li>
+    <li>Flask：{{ flask_version }}</li>
+    <li>Jinja2：{{ jinja2_version }}</li>
+    <li>SQLite（Python 内置 sqlite3）：{{ sqlite_version }}</li>
+  </ul>
+</section>
+{% endblock %}
